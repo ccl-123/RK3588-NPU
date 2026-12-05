@@ -10,15 +10,9 @@
 /*-------------------------------------------
                 Includes
 -------------------------------------------*/
-#include <dlfcn.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include <sys/time.h>
-#include <dirent.h>
-#include <iostream>
-#include <fstream>
-#include <typeinfo>
 #include <vector>
 #include <limits>
 

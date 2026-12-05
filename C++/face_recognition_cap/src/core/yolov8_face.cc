@@ -4,12 +4,9 @@
  * @details 使用 airockchip RKOPT 格式 (4个输出)
  */
 
-#include <dlfcn.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include <sys/time.h>
-#include <iostream>
 #include <vector>
 #include <array>
 #include <cstring>
